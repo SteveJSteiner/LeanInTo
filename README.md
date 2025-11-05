@@ -6,16 +6,31 @@ Experiment with Lean - A project for exploring the Lean theorem prover and funct
 
 [Lean](https://lean-lang.org/) is both a functional programming language and an interactive theorem prover. It's designed for formalizing mathematics and writing verified software. Lean 4 is the latest version, featuring improved performance, better ergonomics, and enhanced metaprogramming capabilities.
 
+## Quick Start
+
+The fastest way to get started is using the bootstrap script:
+
+```bash
+./bootstrap.sh
+```
+
+This will automatically:
+- Check for elan installation and offer to install it if needed
+- Set up the Lean toolchain
+- Verify all tools are working
+- Optionally build the project
+
 ## Project Structure
 
 ```
 LeanInTo/
+├── bootstrap.sh           # Automated setup script
 ├── lakefile.lean          # Lake build configuration
 ├── lean-toolchain         # Specifies the Lean version
-├── Main.lean             # Entry point for the executable
-├── LeanInTo.lean         # Root module of the library
-└── LeanInTo/             # Library source files
-    └── Basic.lean        # Example Lean code
+├── Main.lean              # Entry point for the executable
+├── LeanInTo.lean          # Root module of the library
+└── LeanInTo/              # Library source files
+    └── Basic.lean         # Example Lean code
 ```
 
 ## Prerequisites
