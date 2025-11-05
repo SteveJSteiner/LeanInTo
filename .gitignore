@@ -1,0 +1,19 @@
+# Lake build artifacts
+/build
+/.lake
+/lake-packages
+
+# Lean build artifacts
+*.olean
+.lake/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
